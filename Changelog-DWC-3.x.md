@@ -1,3 +1,15 @@
+Version 3.4-b2
+==============
+
+New features:
+- Greatly improved performance for object model updates
+- Plugins may now register custom i18n data
+- Added controls from DWC-CNC fork
+
+Changed behaviour:
+- Old-style `rr_status` requests are no longer supported
+- Built-In/Third-Party Plugins are now called Integrated/External Plugins
+
 Version 3.4-b1
 ==============
 
