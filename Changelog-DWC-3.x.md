@@ -7,6 +7,7 @@ Compatible versions:
 
 New features:
 - Added support for password protection to SBC connections
+- Integrated new G-code viewer from @Sindarius
 
 Changed behaviour:
 - Increased default number of extrusion factor sliders from two to six
