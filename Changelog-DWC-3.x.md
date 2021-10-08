@@ -1,11 +1,8 @@
-Summary of important changes in recent versions
-===============================================
-
 Version 3.4-b5
 ==============
 
 Compatible versions:
-- DuetSoftwareFramework 3.4-b3
+- DuetSoftwareFramework 3.4-b5
 - RepRapFirmware 3 or newer
 
 Changed behaviour:
