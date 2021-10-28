@@ -1,4 +1,4 @@
-Version 3.4-b5
+Version 3.4-b6
 ==============
 
 Compatible versions:
