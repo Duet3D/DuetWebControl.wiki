@@ -11,7 +11,7 @@ New features:
 Changed behaviour:
 - Modified default extruder feedrates to match values on PanelDue
 - When the controller is halted and the Reset button is displayed, the connection dialog can be dismissed
-- Added message to firmware update prompt advising users to install firmware updates over DWC only on explicit request 
+- Added message to firmware update prompt advising users to install firmware updates over DWC in SBC mode only on explicit request 
 
 Version 3.4-b5
 ==============
