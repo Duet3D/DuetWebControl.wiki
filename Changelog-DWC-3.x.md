@@ -7,6 +7,7 @@ Compatible versions:
 
 New features:
 - Added search/replace/goto dialog to the G-code editor dialog (see [here](https://codemirror.net/demo/search.html) for the key mapping)
+- Prompt after editing `config.g` asks users to either reset or rerun config.
 
 Changed behaviour:
 - Modified default extruder feedrates to match values on PanelDue
