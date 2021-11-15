@@ -85,7 +85,7 @@ add this block below it:
 		id: 'DemoPlugin',
 		name: 'Demo Plugin',
 		author: 'Plugin Author',
-		version,
+		version: '1.0.0',
 		loadDwcResources: () => import(
 			/* webpackChunkName: "DemoPlugin" */
 			'./DemoPlugin/index.js'
