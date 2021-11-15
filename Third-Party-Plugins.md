@@ -64,6 +64,7 @@ Before you continue development, it is highly recommended to make yourself famil
 
 - [Vue](https://vuejs.org/v2/guide/) (for reactive components)
 - [Vuetify](https://vuetifyjs.com/en/getting-started/installation/) (UI framework with all the different components)
+- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) (HTML layout system)
 - [VueRouter](https://router.vuejs.org/) (for SPA browsing/routes)
 - [Vuex](https://vuex.vuejs.org/) (for storing settings and object model data. The `machine` module is guaranteed to hold info of the current or default machine)
 - [chart.js](https://www.chartjs.org/docs/2.9.4/) (for temp and layer charts)
