@@ -95,7 +95,7 @@ add this block below it:
 
 When you modify this block for your own plugin, make sure the `webpackChunkName` always matches your plugin `id`. If they do not match, the plugin cannot be built correctly.
 
-## Limitations
+# Limitations
 
 At present a DWC allows you to
 
