@@ -75,6 +75,7 @@ To get a better idea of the Vue(x) data structures, it is highly recommended to 
 To load your plugin, you must add a new `import` statement to `src/plugins/index.js`. At the end of this file, you can find this line:
 
 ```
+	// Add your own plugins here during development...
 ```
 
 add this block below it:
