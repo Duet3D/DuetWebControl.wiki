@@ -115,7 +115,7 @@ This will generate a `DemoPlugin-1.0.0.zip` file in the `dist` folder that can b
 
 # Limitations
 
-At present a DWC allows you to
+At present a DWC plugin can
 
 - create new routes
 - create new settings tabs
@@ -123,11 +123,11 @@ At present a DWC allows you to
 - access the entire Vuex store including object model(s)
 - import custom NPM packages
 
-but you cannot
+but it cannot
 
 - modify existing parts of the UI
 - replace components
 - hide other menu items
 - use custom Webpack imports
 
-This is planned to be changed in a future version (v3.5+). If you need further API calls, either discuss them on the [forum](https://forum.duet3d.com) or consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
+Additional features are planned for future versions (v3.5+). If you need more API calls, either discuss them on the [forum](https://forum.duet3d.com) and consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
