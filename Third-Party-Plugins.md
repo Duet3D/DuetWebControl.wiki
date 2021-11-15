@@ -1,4 +1,4 @@
-This walkthrough describes how a basic DWC plugin can be developed.
+This walkthrough describes how a basic DWC plugin can be developed with DWC v3.4 and newer.
 
 # Install NodeJS and packages
 
