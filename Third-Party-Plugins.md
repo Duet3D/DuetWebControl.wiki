@@ -102,14 +102,15 @@ At present a DWC allows you to
 - create new routes
 - create new settings tabs
 - add new menu items
-- access the entire Vuex store including the object model(s)
-- import custom packages
+- access the entire Vuex store including object model(s)
+- import custom NPM packages
 
 but you cannot
 
 - modify existing parts of the UI
 - replace components
 - hide other menu items
+- use custom imports
 
 This is planned to be changed in a future version (v3.5+). If you need further API calls, either discuss them on the [forum](https://forum.duet3d.com) or consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
 
