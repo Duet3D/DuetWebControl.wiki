@@ -60,6 +60,8 @@ Note that the `dwcVersion` of this file is set to `auto`. This means whenever yo
 
 The file `index.js` is the main entry point of your plugin and it is executed as soon as your plugin is loaded. Here you can register your own DWC routes and tabs. You can look through the source code of the integrated plugins in `src/plugins` to see how this can be achieved. The [EndstopsPlugin](https://github.com/Duet3D/DSF-Plugins/tree/dev/EndstopsMonitor/src) is another good starting point.
 
+## Components
+
 Before you continue development, it is highly recommended to make yourself familiar with the following components used by DWC:
 
 - [Vue](https://vuejs.org/v2/guide/) (for reactive components)
