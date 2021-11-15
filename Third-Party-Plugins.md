@@ -28,7 +28,7 @@ M586 C"*"
 
 This will ensure that CORS requests from your browser are properly handled so that your `localhost` setup can establish an HTTP connection.
 
-# Setting up a plugin base
+# Creating a plugin
 
 To set up a base for your new plugin, create a new sub-directory under `src/plugins` with an identifier of your choice. Make sure this identifier consists only of alphanumeric characters underscores. Other characters are not permitted.
 
@@ -95,6 +95,18 @@ add this block below it:
 
 When you modify this block for your own plugin, make sure the `webpackChunkName` always matches your plugin `id`. If they do not match, the plugin cannot be built correctly.
 
+Once there, you can start your new integrated plugin from the Settings -> Plugins page.
+
+## Building
+
+When your plugin is complete and you've got it working well as an integrated plugin, you can turn it into an external one. To achieve this, open a console once again in the DWC root directory and run
+
+```
+npm run build-plugin DemoPlugin
+```
+
+This will generate a `DemoPlugin-1.0.0.zip` file in the `dist` folder that can be installed using the "Install Plugin" button on the Settings -> Plugins page.
+
 # Limitations
 
 At present a DWC allows you to
@@ -113,13 +125,3 @@ but you cannot
 - use custom Webpack imports
 
 This is planned to be changed in a future version (v3.5+). If you need further API calls, either discuss them on the [forum](https://forum.duet3d.com) or consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
-
-# Building
-
-When your plugin is complete and you've got it working well as an integrated plugin, you can turn it into an external one. To achieve this, open a console once again in the DWC root directory and run
-
-```
-npm run build-plugin DemoPlugin
-```
-
-This will generate a `DemoPlugin-1.0.0.zip` file in the `dist` folder that can be installed using the "Install Plugin" button on the Settings -> Plugins page.
