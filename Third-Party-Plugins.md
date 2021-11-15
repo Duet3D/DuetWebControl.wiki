@@ -113,7 +113,7 @@ but you cannot
 
 This is planned to be changed in a future version (v3.5+). If you need further API calls, either discuss them on the [forum](https://forum.duet3d.com) or consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
 
-# Building plugins
+# Building
 
 When your plugin is complete and you've got it working well as an integrated plugin, you can turn it into an external one. To achieve this, open a console once again in the DWC root directory and run
 
