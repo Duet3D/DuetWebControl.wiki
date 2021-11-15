@@ -34,6 +34,7 @@ Before you continue development, it is highly recommended to make yourself famil
 
 - [Vue](https://vuejs.org/v2/guide/) (for reactive components)
 - [Vuetify](https://vuetifyjs.com/en/getting-started/installation/) (UI framework with all the different components)
+- [Material Design Icons](https://materialdesignicons.com/) (icon collection for UI elements)
 - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) (HTML layout system)
 
 - [VueRouter](https://router.vuejs.org/) (for SPA browsing/routes)*
@@ -75,6 +76,11 @@ Note that the `dwcVersion` of this file is set to `auto`. This means whenever yo
 ## index.js
 
 The file `index.js` is the main entry point of your plugin and it is executed as soon as your plugin is loaded. Here you can register your own DWC routes and tabs. You can look through the source code of the integrated plugins in `src/plugins` to see how this can be achieved. The [EndstopsPlugin](https://github.com/Duet3D/DSF-Plugins/tree/dev/EndstopsMonitor/src) is another good starting point.
+
+Check out the [src/routes/index.js](https://github.com/Duet3D/DuetWebControl/blob/v3.4-dev/src/routes/index.js) file to see how you can
+- register custom menu categories (`registerCategory`)
+- register custom menu items and routes (`registerRoute`)
+- register custom settings tabs on the General or Machine-Specific pages (`registerSettingTab`)
 
 ## Plugin import
 
@@ -122,6 +128,7 @@ At present a DWC plugin can
 - add new menu items
 - access the entire Vuex store including object model(s)
 - import custom NPM packages
+- use Vuetify components and icons from the mdi collection
 
 but it cannot
 
