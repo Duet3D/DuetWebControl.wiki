@@ -97,7 +97,7 @@ When you modify this block for your own plugin, make sure the `webpackChunkName`
 
 Once there, you can start your new integrated plugin from the Settings -> Plugins page.
 
-## Building
+## Build
 
 When your plugin is complete and you've got it working well as an integrated plugin, you can turn it into an external one. To achieve this, open a console once again in the DWC root directory and run
 
