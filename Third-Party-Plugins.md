@@ -110,7 +110,7 @@ but you cannot
 - modify existing parts of the UI
 - replace components
 - hide other menu items
-- use custom imports
+- use custom Webpack imports
 
 This is planned to be changed in a future version (v3.5+). If you need further API calls, either discuss them on the [forum](https://forum.duet3d.com) or consider opening a new PR on [GitHub](https://github.com/Duet3D/DuetWebControl/pulls).
 
