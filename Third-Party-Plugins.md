@@ -28,6 +28,22 @@ M586 C"*"
 
 This will ensure that CORS requests from your browser are properly handled so that your `localhost` setup can establish an HTTP connection.
 
+# Components
+
+Before you continue development, it is highly recommended to make yourself familiar with the following components used by DWC:
+
+- [Vue](https://vuejs.org/v2/guide/) (for reactive components)
+- [Vuetify](https://vuetifyjs.com/en/getting-started/installation/) (UI framework with all the different components)
+- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) (HTML layout system)
+
+- [VueRouter](https://router.vuejs.org/) (for SPA browsing/routes)*
+- [Vuex](https://vuex.vuejs.org/) (for storing settings and object model data. The `machine` module is guaranteed to hold info of the current or default machine)*
+- [chart.js](https://www.chartjs.org/docs/2.9.4/) (for temp and layer charts)*
+
+_* optional_
+
+To get a better idea of the Vue(x) data structures, it is highly recommended to install the [Vue DevTools](https://devtools.vuejs.org/) browser add-on as well.
+
 # Creating a plugin
 
 To set up a base for your new plugin, create a new sub-directory under `src/plugins` with an identifier of your choice. Make sure this identifier consists only of alphanumeric characters underscores. Other characters are not permitted.
@@ -59,22 +75,6 @@ Note that the `dwcVersion` of this file is set to `auto`. This means whenever yo
 ## index.js
 
 The file `index.js` is the main entry point of your plugin and it is executed as soon as your plugin is loaded. Here you can register your own DWC routes and tabs. You can look through the source code of the integrated plugins in `src/plugins` to see how this can be achieved. The [EndstopsPlugin](https://github.com/Duet3D/DSF-Plugins/tree/dev/EndstopsMonitor/src) is another good starting point.
-
-## Components
-
-Before you continue development, it is highly recommended to make yourself familiar with the following components used by DWC:
-
-- [Vue](https://vuejs.org/v2/guide/) (for reactive components)
-- [Vuetify](https://vuetifyjs.com/en/getting-started/installation/) (UI framework with all the different components)
-- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) (HTML layout system)
-
-- [VueRouter](https://router.vuejs.org/) (for SPA browsing/routes)*
-- [Vuex](https://vuex.vuejs.org/) (for storing settings and object model data. The `machine` module is guaranteed to hold info of the current or default machine)*
-- [chart.js](https://www.chartjs.org/docs/2.9.4/) (for temp and layer charts)*
-
-_* optional_
-
-To get a better idea of the Vue(x) data structures, it is highly recommended to install the [Vue DevTools](https://devtools.vuejs.org/) browser add-on as well.
 
 ## Plugin import
 
