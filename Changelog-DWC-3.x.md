@@ -2,7 +2,7 @@ Version 3.4-b7
 ==============
 
 Compatible versions:
-- DuetSoftwareFramework 3.4-b6
+- DuetSoftwareFramework 3.4-b7
 - RepRapFirmware 3.4
 
 New features:
