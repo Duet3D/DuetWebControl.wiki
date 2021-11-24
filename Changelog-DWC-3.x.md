@@ -1,3 +1,23 @@
+Version 3.4-b7
+==============
+
+Compatible versions:
+- DuetSoftwareFramework 3.4-b6
+- RepRapFirmware 3.4
+
+New features:
+- Added new bottom navigation menu for mobile devices and made margins smaller depending on the screen size
+- Added back "Install Updates" button for standalone mode users
+- Moved plugin tabs to a single page and added new "Install Plugin" button to "External Plugins" page
+- Selected nodes on the object model browser can be copied using a new button
+- Added new `npm run build-plugin` script allowing users to build external plugins easily (see also the new [plugin guide](https://github.com/Duet3D/DuetWebControl/wiki/Third-Party-Plugins))
+
+Changed behaviour:
+- Reduced height of navigation menu items in desktop mode
+
+Bug fix:
+- Webcams could not have an indefinite update intervals (0ms) which could conflict with MJPG streams
+
 Version 3.4-b6
 ==============
 
@@ -13,9 +33,6 @@ Changed behaviour:
 - Modified default extruder feedrates to match values on PanelDue
 - When the controller is halted and the Reset button is displayed, the connection dialog can be dismissed
 - Added message to firmware update prompt advising users to install firmware updates over DWC in SBC mode only on explicit request
-
-Bug fix:
-- Webcams could not have an indefinite update intervals (0ms) which could conflict with Motion MJPG streams
 
 Version 3.4-b5
 ==============
