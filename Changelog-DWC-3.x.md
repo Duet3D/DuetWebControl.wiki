@@ -1,4 +1,4 @@
-Version 3.4-b7
+Version 3.4-b7 (in preparation)
 ==============
 
 Compatible versions:
@@ -17,6 +17,7 @@ Changed behaviour:
 
 Bug fix:
 - Webcams could not have an indefinite update intervals (0ms) which could conflict with MJPG streams
+- Layer stats were not properly regenerated after reconnecting to a Duet in standalone mode
 
 Version 3.4-b6
 ==============
