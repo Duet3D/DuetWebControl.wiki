@@ -11,6 +11,7 @@ New features:
 - Moved plugin tabs to a single page and added new "Install Plugin" button to "External Plugins" page
 - Selected nodes on the object model browser can be copied using a new button
 - Added new `npm run build-plugin` script allowing users to build external plugins easily (see also the new [plugin guide](https://github.com/Duet3D/DuetWebControl/wiki/Third-Party-Plugins))
+- Added Japanese translations (thanks nyarurato)
 
 Changed behaviour:
 - Reduced height of navigation menu items in desktop mode
