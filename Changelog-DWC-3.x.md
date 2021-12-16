@@ -3,7 +3,7 @@ Version 3.4-b7 (in preparation)
 
 Compatible versions:
 - DuetSoftwareFramework 3.4-b7
-- RepRapFirmware 3.4
+- RepRapFirmware 3.4-b7
 
 New features:
 - Added new bottom navigation menu for mobile devices and made margins smaller depending on the screen size
