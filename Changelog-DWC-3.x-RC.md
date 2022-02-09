@@ -1,3 +1,40 @@
+Version 3.4-rc1
+===============
+
+Compatible versions:
+- DuetSoftwareFramework 3.4-rc1
+- RepRapFirmware 3.4-rc1
+
+New features:
+- Added support for thumbnails for both SBC and standalone mode
+- Sensor temperatures are now displayed per layer in the tooltip of the layer chart (if available)
+- Replaced old notification system with a new one preventing potential overlap of the E-STOP button
+- Small icon menu can be enabled on demand in the settings
+- Added back options to allow users to specify which tool change macros are supposed to be executed
+- Users can choose if the current or file timestamp should be used for file uploads
+- Sliders can be replaced with numeric inputs on demand
+
+Changed behaviour:
+- Resume button is no longer enabled while a print is being paused
+- Removed auto-sleep button. Invoke M1 or a custom macro in your end G-code if you 
+- Default delay before settings/cache elements are saved is greatly reduced
+- Homing buttons are enabled unless the corresponding axes are homed or movement without homing is permitted (see M564)
+- Webcam content is disabled when the webcam page is hidden
+- Filaments menu item is only visible in FFF mode
+- DWC can connect to http://localhost (alternative to http://[hostname])
+- Made "Install Updates" button visible in SBC mode for non-Duet boards
+- Made bottom navigation bar optional and changed navigation menu again for smartphones
+- Tool state is now modified using M568 instead of G10
+- Document title is put into braces when the machine is disconnected
+- Syntax highlighting is always enabled unless the OSK plugin is enabled
+
+Bug fixes:
+- Non-default system directory was not correctly loaded aft4er connecting
+- Connecting dialog was briefly hidden before it was displayed again on reconnects
+- Object model patches could delete certain properties that should remain existent
+- Upload progress bar remained active for empty files even after the file had been completely uploaded
+- When a menu category was collapsed and then expanded again, all the other categories collapsed
+
 Version 3.3-rc3
 ===============
 
