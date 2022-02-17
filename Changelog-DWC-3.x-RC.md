@@ -5,6 +5,9 @@ Compatible versions:
 - DuetSoftwareFramework 3.4-rc2
 - RepRapFirmware 3.4-rc2
 
+New features:
+- Added support for JPEG thumbnails
+
 Changed behaviour:
 - Minor changes to the look of the main menu in desktop mode
 
