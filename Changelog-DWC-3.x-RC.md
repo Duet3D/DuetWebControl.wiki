@@ -1,3 +1,13 @@
+Version 3.4-rc2
+===============
+
+Compatible versions:
+- DuetSoftwareFramework 3.4-rc2
+- RepRapFirmware 3.4-rc2
+
+Changed behaviour:
+- Minor changes to the look of the main menu in desktop mode
+
 Version 3.4-rc1
 ===============
 
