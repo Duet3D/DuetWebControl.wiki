@@ -10,6 +10,14 @@ New features:
 
 Changed behaviour:
 - Minor changes to the look of the main menu in desktop mode
+- Invalid JSON from RRF is always logged to the console
+- Thumbnail data is explicitly checked after receipt in standalone mode
+
+Bug fixes:
+- In SBC mode, /machine/connect was not repeatedly called on reconnect
+- Webcam stream was not actively interrupted when the page was deactivated
+- File edit dialog could throw an exception under certain circumstances
+- During updates/resets boards[0] was not fully available but a property was accessed
 
 Version 3.4-rc1
 ===============
