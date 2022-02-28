@@ -50,7 +50,7 @@ Changed behaviour:
 - Syntax highlighting is always enabled unless the OSK plugin is enabled
 
 Bug fixes:
-- Non-default system directory was not correctly loaded aft4er connecting
+- Non-default system directory was not correctly loaded after connecting
 - Connecting dialog was briefly hidden before it was displayed again on reconnects
 - Object model patches could delete certain properties that should remain existent
 - Upload progress bar remained active for empty files even after the file had been completely uploaded
