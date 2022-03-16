@@ -60,6 +60,12 @@ Bug fixes:
 - File edit dialog could throw an exception under certain circumstances
 - During updates/resets boards[0] was not fully available but DWC attempted to access a property from it
 
+Changes since 3.4-rc2:
+- Changed the way non-blocking button G-codes are sent to RRF/DSF (e.g. movement or babystepping codes)
+- Updated translations and documentation links for docs.duet3d.com
+- Plugin install dialog asks users to reload the page if DWC plugins were updated
+- Bug fix: "Ignore file timestamp on upload" wasn't working as expected in standalone mode
+
 Version 3.3.0
 =============
 
