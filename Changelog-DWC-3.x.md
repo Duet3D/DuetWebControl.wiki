@@ -31,7 +31,7 @@ Changed behaviour:
 - Added message to firmware update prompt advising users to install firmware updates over DWC in SBC mode only on explicit request (only on Duet)
 - Reduced height of navigation menu items in desktop mode
 - Resume button is no longer enabled while a print is being paused
-- Removed auto-sleep button. Invoke M1 or a custom macro in your end G-code if you
+- Removed auto-sleep button. Invoke M1 or a custom macro in your end G-code if you want to turn off the heaters at the end of a print
 - Default delay before settings/cache elements are saved is greatly reduced
 - Homing buttons are enabled unless the corresponding axes are homed or movement without homing is permitted (see M564)
 - Webcam content is disabled when the webcam page is hidden
