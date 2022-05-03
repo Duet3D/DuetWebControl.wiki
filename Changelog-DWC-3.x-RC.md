@@ -1,3 +1,19 @@
+Version 3.4.1-rc1
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.1-rc1
+- RepRapFirmware 3.4.1-rc1
+
+New features:
+- Added support for custom precision (up to 0.001mm) and for displaying the coordinates in inch (thanks @MZachmann)
+- Updated French translations (thanks @Erinell)
+
+Bug fixes:
+- Some chart colours were incorrect in dark mode
+- Certain enum values were missing from the object model
+- Restoring the move steps for additional axes was not working
+
 Version 3.4-rc2
 ===============
 
