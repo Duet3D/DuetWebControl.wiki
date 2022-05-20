@@ -1,3 +1,18 @@
+Version 3.4.1-rc2
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.1-rc2
+- RepRapFirmware 3.4.1-rc2
+
+Changed behaviour:
+- Code editor with syntax highlighting is disabled on iOS devices to avoid input problems
+
+Bug fixes:
+- Job progress did not use extruder totals if applicable
+- Unnecessary HTTP header key was passed to JSON requests
+- Rotary delta configurations set a wrong kinematics type in the object model
+
 Version 3.4.1-rc1
 =================
 
