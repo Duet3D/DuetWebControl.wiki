@@ -4,24 +4,17 @@ Version 3.4.1
 **If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 as well.**
 
 New features:
-- Added OpenAPI definition for HTTP APIs
-
-Changed behaviour:
-- Improved SPI protocol error handling
-- DCS outputs an info message when the connection is lost because of too little CPU time
-- Main object model class is no longer sealed
+- Added support for inch display units (thanks MZachmann)
 
 Bug fixes:
-- DSF user and AppArmor templates were missing permissions for webcam access on Debian Buster
-- Some object model values were not reactive in DuetAPI
-- Usage of the `custom` input shaper was not supported
-- `M112` and `M999` did not wait for potential firmware updates to finish first
-- Code files could be edited while they were being processed
-- DuetHttpClient did not set valid `X-Session-Key` when reconnecting to Duets in SBC mode
-- Improved logging in IPC backend to avoid unnecessary memory allocations
-- Rotary delta configurations set the wrong kinematics type in the object model
-- Added network.interfaces[].state in SBC mode
-- Sequential printing could provoke an exception in the layer update code (i.e. when the layer number went down)
+- Added missing support for iOS 9 devices (yet untested)
+- Disabled CodeMirror text editor for iOS devices due to selection bug
+- Certain colours of the charts were not updated when switching to dark theme
+- Webcam rotation/flip options were broken
+- `Content-Type` header was incorrectly set in HTTP requests for Duets in standalone mode
+- Job progress did not use filament information if available
+- Added missing values to the object model
+- Custom move steps for extra axes (e.g. U, V) were not properly loaded from the settings
 
 Version 3.4.0
 =============
