@@ -1,3 +1,24 @@
+Version 3.4.2-rc1
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.2-rc1
+- RepRapFirmware 3.4.2-rc1
+
+New features:
+- Added support for VSCode and for i18n-ally extension
+- If rr_gcode returns a non-zero err value, the code is no longer awaited and a warning is printed (standalone mode)
+
+Bug fixes:
+- Copy button on object model browser was no longer aligned
+- Code input could exceed the maximum allowed buffer size in standalone mode (255 chars)
+- Files with apostrophes in the filename were not correctly invoked
+- Delete menu item showed up twice on the Filaments page
+- Help links pointed to outdated documentation
+- G-code viewer did not display temps correctly if the tool list contained gaps
+- Fixed tool inputs for Chrome on Android
+- Disabled translation prompt that showed up in Chrome browsers
+
 Version 3.4.1-rc2
 =================
 
