@@ -1,3 +1,18 @@
+Version 3.4.2-rc2
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.2-rc2
+- RepRapFirmware 3.4.2-rc2
+
+New features:
+- Improved VSCode support
+- Updated Chinese translations (thanks ningjiazun)
+
+Bug fixes:
+- Reverted browserlist changes because it renders external plugins incompatible
+- Fixed some translations using new i18n-ally support
+
 Version 3.4.2-rc1
 =================
 
