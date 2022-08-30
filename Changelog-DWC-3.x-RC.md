@@ -5,6 +5,15 @@ Compatible versions:
 - DuetSoftwareFramework 3.4.2-rc2
 - RepRapFirmware 3.4.2-rc2
 
+There are no changes since v3.4.2-rc2.
+
+Version 3.4.2-rc2
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.2-rc2
+- RepRapFirmware 3.4.2-rc2
+
 New features:
 - Improved VSCode support
 - Updated Chinese translations (thanks ningjiazun)
