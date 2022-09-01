@@ -1,11 +1,11 @@
-Version 3.4.2-rc2
+Version 3.4.2-rc3
 =================
 
 Compatible versions:
-- DuetSoftwareFramework 3.4.2-rc2
-- RepRapFirmware 3.4.2-rc2
+- DuetSoftwareFramework 3.4.2-rc3
+- RepRapFirmware 3.4.2-rc3
 
-There are no changes since v3.4.2-rc2.
+There are no changes since v3.4.2-rc3.
 
 Version 3.4.2-rc2
 =================
