@@ -1,3 +1,27 @@
+Version 3.4.2
+=============
+
+**If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 and 3.4.1 as well.**
+
+New features:
+- Added support for VSCode and for i18n-ally extension
+- If rr_gcode returns a non-zero err value, the code is no longer awaited and a warning is printed (standalone mode)
+- Updated Chinese translations (thanks ningjiazun)
+- Updated Spanish translations (thanks ajtudela)
+- Added Ukranian translations (thanks ctaras)
+
+Bug fixes:
+- Fix macro list icon size (thanks ctaras)
+- Fixed some translations using new i18n-ally support
+- Copy button on object model browser was no longer aligned
+- Code input could exceed the maximum allowed buffer size in standalone mode (255 chars)
+- Files with apostrophes in the filename were not correctly invoked
+- Delete menu item showed up twice on the Filaments page
+- Help links pointed to outdated documentation
+- G-code viewer did not display temps correctly if the tool list contained gaps
+- Fixed tool inputs for Chrome on Android
+- Disabled translation prompt that showed up in Chrome browsers
+
 Version 3.4.1
 =============
 
