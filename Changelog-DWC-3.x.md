@@ -1,3 +1,11 @@
+Version 3.4.3
+=============
+
+**If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 to 3.4.2 as well.**
+
+New features:
+- Empty file uploads must be confirmed (extra safety check to avoid potential issues with `config.g`)
+
 Version 3.4.2
 =============
 
