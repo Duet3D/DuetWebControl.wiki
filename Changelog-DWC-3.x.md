@@ -1,3 +1,14 @@
+Version 3.4.4
+=============
+
+**If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 to 3.4.3 as well.**
+
+New features:
+- Last modified timestamps are now passed to file upload requests in SBC mode
+
+Bug fixes:
+-Timestamps in ISO8601 format did not contain leading zeros
+
 Version 3.4.3
 =============
 
