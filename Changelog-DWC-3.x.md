@@ -1,4 +1,4 @@
-Version 3.4.4
+Version 3.4.5
 =============
 
 **If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 to 3.4.4 as well.**
