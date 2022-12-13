@@ -1,3 +1,22 @@
+Version 3.5-b1
+==============
+
+Upgrade notes:
+- Internet Explorer 11 and probably old iOS/Safari versions are no longer supported
+- It is highly improbable that plugins built for DWC v3.4 can be loaded with v3.5 due to an upgrade from Webpack 4 to 5
+- External plugin support is considered experimental at this point because the Webpack custom imports plugin had to be rewritten
+
+New features:
+- Ported every component to TypeScript
+- Moved over to the new [@duet3d/objectmodel](https://www.npmjs.com/package/@duet3d/objectmodel) TypeScript definition of the object model (WIP)
+- Upgraded all packages except Vue 2 and ChartJS to the latest versions (including Webpack 5)
+- Multiple bed heaters can be grouped as a single one using a new machine-specific setting
+- Added missing translations where applicable using i18n-ally
+- Added new setting to customize auto-switching to the Job Status page on job start (thanks MintyTrebor)
+
+Bug fixes:
+- It is no longer necessary to run newer NodeJS versions with the `--openssl-legacy-provider` option
+
 Version 3.4-b7
 ==============
 
