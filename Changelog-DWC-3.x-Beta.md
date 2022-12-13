@@ -2,7 +2,7 @@ Version 3.5-b1
 ==============
 
 Upgrade notes:
-- Internet Explorer 11 and probably old iOS/Safari versions are no longer supported
+- Internet Explorer 11 and probably older iOS/Safari versions are no longer supported
 - It is highly improbable that plugins built for DWC v3.4 can be loaded with v3.5 due to an upgrade from Webpack 4 to 5
 - External plugin support is considered experimental at this point because the Webpack custom imports plugin had to be rewritten
 
