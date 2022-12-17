@@ -17,6 +17,7 @@ New features:
 
 Bug fixes:
 - It is no longer necessary to run newer NodeJS versions with the `--openssl-legacy-provider` option
+- Changed text color of the selected node in the object model browser to white in dark mode
 
 Version 3.4-b7
 ==============
