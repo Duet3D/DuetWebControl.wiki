@@ -8,7 +8,7 @@ Upgrade notes:
 
 New features:
 - Ported every component to TypeScript
-- Moved over to the new [@duet3d/objectmodel](https://www.npmjs.com/package/@duet3d/objectmodel) TypeScript definition of the object model (WIP)
+- Moved over to the new [@duet3d/objectmodel](https://www.npmjs.com/package/@duet3d/objectmodel) TypeScript definition of the object model
 - Upgraded all packages except Vue 2 and ChartJS to the latest versions (including Webpack 5)
 - Multiple bed heaters can be grouped as a single one using a new machine-specific setting
 - Added missing translations where applicable using i18n-ally
