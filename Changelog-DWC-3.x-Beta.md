@@ -14,6 +14,8 @@ New features:
 - Added missing translations where applicable using i18n-ally
 - Added new setting to customize auto-switching to the Job Status page on job start (thanks MintyTrebor)
 - Added extrusion rate / volumetric flow rate (toggling between is possible by clicking on the label)
+- Message boxes with confirmation can be dismissed again globally
+- Added build time to the hover title of the Duet Web Control version on the settings page
 
 Bug fixes:
 - It is no longer necessary to run newer NodeJS versions with the `--openssl-legacy-provider` option
