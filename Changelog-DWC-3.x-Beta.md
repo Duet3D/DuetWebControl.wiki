@@ -1,3 +1,35 @@
+Version 3.5.0-beta.2 (in preparation)
+==============
+
+Upgrade notes:
+- Accelerometer plugin is no longer included, so a warning on first load may show up. Use the Input Shaping plugin instead
+
+New features:
+- Replaced previous code editor with Monaco (same component as in VS Code) including new G-code highlighting
+- Tools, beds, and chambers can be grouped as single items
+- Added several new icons to the tools panel
+- Plugins are loaded asynchronously to improve initial loading speed drastically especially in standalone mode
+- In SBC mode `dsf-update.zip` containing .debs or single .deb files can be uploaded if `RootPluginSupport` is enabled in `config.json`
+- When a start-up error occurs, it is now displayed as a notification and log item upon (re-)connect
+
+Changed behaviour:
+- Volumetric flow is displayed by default in FFF mode
+- "Connecting..." dialog is no longer persistent in PWA mode in case third-party plugins offer extra functionality
+- When a file has been simulated, instead of simulating the file again the file can be started instead
+
+API changes:
+- Added new Vuex machine action to perform custom HTTP requests for third-party plugins
+- Users can now provide custom translation strings in the format `<i18n.key>#arg1(#arg2...)#` from RRF (echo, M291, etc)
+
+Bug fixes:
+- Fixed display of driver IDs in the object model browser
+- Message box for OK-only did not send `M292`
+- Extra sensor options did not relate to correct indices
+- `default` property of message boxes did not allow correct type changes (e.g int -> string)
+- Error messages could start with two "Error" prefixes
+- CNC movement panel did nnot display correct feedrates
+- Fixed axis position display in CNC mode
+
 Version 3.5-b1
 ==============
 
