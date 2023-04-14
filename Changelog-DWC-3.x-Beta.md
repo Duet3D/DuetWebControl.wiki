@@ -24,6 +24,7 @@ Bug fixes:
 - File list would not load completely if a file was deleted while fileinfo was obtained
 - Fixed tool fan on the Job Status page
 - Fixed control of bed and chamber heaters with diverging heater/slot numbers
+- Fixed spurious G-code hangs in standalone mode
 
 Version 3.5.0-beta.2
 ==============
