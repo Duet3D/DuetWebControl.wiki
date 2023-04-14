@@ -1,3 +1,30 @@
+Version 3.5.0-beta.3 (in preparation)
+==============
+
+New features:
+- Input shaping profiles show damping factor in list if applicable
+- Code editor shows ruler at column 255 to indicate maximum G-code length
+- Added support for recursive delete operations
+- Implemented new dialog informing users about incompatible software versions (may be disabled in the settings)
+- Added new context menu action to duplicate filaments (only applicable to `config.g`, `load.g`, and `unload.g`)
+- Dark theme and locale is applied depending on system settings on first DWC load
+- Warning message is shown if no more than 5% free space is available upon connecting
+- All software versions are enumerated on the Machine Settings page
+
+Changed behaviour:
+- Moved plugin menu items to the Plugins category
+- Removed `M561` option from compensation menu
+
+Bug fixes:
+- Default message box value was not updated correctly
+- Minor fixes in the G-code syntax highlighting
+- Input shaping selection with multiple boards was not working
+- Line numbers could be truncated in very large files
+- Thumbnail cache of subdirectories was cleared on refresh
+- File list would not load completely if a file was deleted while fileinfo was obtained
+- Fixed tool fan on the Job Status page
+- Fixed control of bed and chamber heaters with diverging heater/slot numbers
+
 Version 3.5.0-beta.2
 ==============
 
