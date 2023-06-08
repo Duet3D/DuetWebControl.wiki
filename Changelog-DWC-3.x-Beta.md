@@ -1,3 +1,32 @@
+Version 3.5.0-beta.4 (in preparation)
+==============
+
+New features:
+- Syntax highlighting for menu files and board.txt file used on STM32 (thanks jaysuk)
+- Support for HTTP session keys instandalone mode so the G-code reply shows up on all sessions from a single IP address
+- Addition of new button to indent comments following G/M/T-codes in G-code files
+- Introduced new setting to enable/disable the webcam using a switch
+- Added Dutch translations
+
+Changed behaviour:
+- Monaco editor is automatically disabled on mobile devices due to touch incompatibilities
+- Auto-completion is disabled in the Monaco editor
+- Local storage is automatically cleared if full
+- Update object cancel dialogs to clearly define the action
+- Error dialog is shown if the software versions are incompatible (major/minor version mismatch)
+- Warning notification is shown if not all software versions are equal (patch version mismatch)
+
+Bug fixes:
+- Fixed workplace number index in CNC UI
+- Automatic saving of G/M/T codes from input fields was not working under certain conditions
+- Fixed syntax highlighting for repeated G2/G3 codes (Fanuc-style) and for T-1
+- OSK could overlap on the editor
+- Filename parsing of damping factor was only partially working in the input shaping plugin (since 3.5.0-beta.3)
+- Profile list of IS plugin could become excessively large
+- Improved error handling if saving to local storage is not supported
+- Fixed minimum of damping factor input in IS plugin
+- Pause/Cancel buttons were not disabled when cancelling a print
+
 Version 3.5.0-beta.3
 ==============
 
