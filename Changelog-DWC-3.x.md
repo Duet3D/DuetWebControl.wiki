@@ -1,3 +1,22 @@
+Version 3.4.6
+=============
+
+**If you are upgrading from a version older than 3.4.0, please read the upgrade notes for 3.4.0 to 3.4.5 as well.**
+
+Compatible versions:
+- DuetSoftwareFramework 3.4.6
+- RepRapFirmware 3.4.6
+
+New features:
+- Updated various translations
+- Added special i18n string formats for OEM substitutions
+
+Bug fixes:
+- Fixed length check in file edit dialog
+- OSK could overlap the code editor
+- Minor fixes for fileinfo caching
+- Sorting on filaments dialog was not working correctly
+
 Version 3.4.5
 =============
 
