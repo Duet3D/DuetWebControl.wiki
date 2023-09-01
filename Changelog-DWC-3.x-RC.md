@@ -1,4 +1,4 @@
-Version 3.4.6-rc.1 (changes since 3.5.0-beta.4)
+Version 3.5.0-rc.1 (changes since 3.5.0-beta.4)
 =================
 
 Compatible versions:
