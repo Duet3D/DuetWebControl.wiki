@@ -1,3 +1,24 @@
+Version 3.4.6-rc.1 (changes since 3.5.0-beta.4)
+=================
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.0-rc.1
+- RepRapFirmware 3.5.0-rc.1
+
+New features:
+- External plugins in `src/plugins` are automatically included so they can be added as git submodules (but not when DWC core is built)
+- Added automatic import support for `dwc-src` subdirectory in plugin folders (preferred alternative to `src`)
+
+Changed behaviour:
+- When RRF plugins containing `daemon.g` are updated, that file is renamed to `daemon.g.bak` instead of deleting it
+- Previously reset faulted heaters no longer require a countdown
+
+Bug fixes:
+- File lists no longer refresh automatically while multi-file uploads are in progress
+- Reset prompt did not show up if the machine remains halted
+- Download as CSV/Text wasn't working under certain circumstances
+- Fixed sorting in filaments dialog
+
 Version 3.4.6-rc.1
 =================
 
