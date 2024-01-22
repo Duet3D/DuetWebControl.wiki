@@ -1,5 +1,10 @@
 This walkthrough describes how a basic DWC plugin can be developed with DWC v3.4 and newer.
 
+# Duet3D plugin repository
+
+Additional information on how to submit your plugin for hosting on the [Duet3D plugin repository is available here](
+https://plugins.duet3d.com/guide/submission.html)
+
 # Install NodeJS and packages
 
 In order to develop custom plugins it is necessary to set up a working [NodeJS](https://nodejs.org/en/download/) installation first.
@@ -57,7 +62,7 @@ Create both using a text editor.
 
 ## plugin.json
 
-The file `plugin.json` holds installation information for your plugin. Refer to the [DSF Plugin](https://github.com/Duet3D/DuetSoftwareFramework/wiki/Third-Party-Plugins) documentation for further details about its format. A very basic example for DWC-only plugin looks like this:
+The file `plugin.json` holds installation information for your plugin. Refer to the [DSF Plugin](https://github.com/Duet3D/DuetSoftwareFramework/wiki/Third-Party-Plugins) documentation for further details about its format and how to bundle the plugin for installation. A very basic example for DWC-only plugin looks like this:
 
 ```
 {
