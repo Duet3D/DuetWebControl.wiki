@@ -1,3 +1,14 @@
+Version 3.5.0-rc.3 (changes since 3.5.0-rc.2)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.0-rc.3
+- RepRapFirmware 3.5.0-rc.3
+
+Bug fixes:
+- `M291 S4` with too many choices created a button row that did not wrap
+- Fixed minor gap between babystep buttons on certain screen sizes
+
 Version 3.5.0-rc.2 (changes since 3.5.0-rc.1)
 ==================
 
