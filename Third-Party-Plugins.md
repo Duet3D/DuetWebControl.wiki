@@ -76,7 +76,7 @@ The file `plugin.json` holds installation information for your plugin. Refer to 
 }
 ```
 
-Note that the `dwcVersion` of this file is set to `auto`. This means whenever you build the plugin using the `npm run build-plugin` script, `auto` is replaced with the DWC version from `package.json`. For stable releases you could set this to `3.4` to target all 3.4 releases, but this is strongly discouraged for unstable releases due to potential incompatibilities.
+Note that the `dwcVersion` of this file is set to `auto`. This means whenever you build the plugin using the `npm run build-plugin` script, `auto` is replaced with the DWC version from `package.json`. For stable releases you could also set this to `3.5` to target all 3.5.X releases, and for this purpose there is now the `auto-major` placeholder (supported from v3.5.0).
 
 ## index.js
 
