@@ -1,3 +1,28 @@
+Version 3.5.0-rc.4 (changes since 3.5.0-rc.3)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.0-rc.4
+- RepRapFirmware 3.5.0-rc.4
+
+API changes:
+- Added "auto-major" version placeholder to plugin buidl script to reference e.g. `3.5` instead of `3.5.0`
+
+New features:
+- Files ending with .g.bak are now displayed with syntax highlighting
+
+Bug fixes:
+- Fixed spurious JS error messages in the console caused by items in the tool/heater list
+- Colons in filenames could result in file operation errors
+- File edit dialog no longer asked for confirmation when closing after changes
+- Downgraded monaco code editor due to incompatibilities with Chromium on Debian Buster
+- Version check was partially broken in the install plugin dialog
+- Upload button in mobile view was not round
+- Code editor was not focused automatically when the editor opened
+- Fixed alignment of axis position label in msgbox
+- Fixed rendering bug affecting hangprinter anchors
+- Fixed support for boards[].wifiFirmwareFileName
+
 Version 3.5.0-rc.3 (changes since 3.5.0-rc.2)
 ==================
 
