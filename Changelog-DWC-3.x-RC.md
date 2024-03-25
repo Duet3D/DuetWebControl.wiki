@@ -11,6 +11,9 @@ API changes:
 New features:
 - Files ending with .g.bak are now displayed with syntax highlighting
 
+Changed behaviour:
+- Installing DuetWebControl.bin is no longer supported due to incompatibilities with new SBC update code `M997 S2` (Bookworm-based DuetPi only)
+
 Bug fixes:
 - Fixed spurious JS error messages in the console caused by items in the tool/heater list
 - Colons in filenames could result in file operation errors
@@ -21,7 +24,9 @@ Bug fixes:
 - Code editor was not focused automatically when the editor opened
 - Fixed alignment of axis position label in msgbox
 - Fixed rendering bug affecting hangprinter anchors
-- Fixed support for boards[].wifiFirmwareFileName
+- Fixed support for boards[].wifiFirmwareFileNameUpdating
+- `move.axes` can be queried sequentially to support up to 30 configured axes
+- Refreshing the G-code filelist with only 1-2 files could lead to occasional update stalls
 
 Version 3.5.0-rc.3 (changes since 3.5.0-rc.2)
 ==================
