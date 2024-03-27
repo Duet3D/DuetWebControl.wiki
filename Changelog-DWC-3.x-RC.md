@@ -10,6 +10,7 @@ API changes:
 
 New features:
 - Files ending with .g.bak are now displayed with syntax highlighting
+- E-STOP button can now be used even when a message box is open
 
 Changed behaviour:
 - Installing DuetWebControl.bin is no longer supported due to incompatibilities with new SBC update code `M997 S2` (Bookworm-based DuetPi only)
@@ -27,6 +28,7 @@ Bug fixes:
 - Fixed support for boards[].wifiFirmwareFileNameUpdating
 - `move.axes` can be queried sequentially to support up to 30 configured axes
 - Refreshing the G-code filelist with only 1-2 files could lead to occasional update stalls
+- Object model browser did not display referenced `<see cref="..."/>` properties
 
 Version 3.5.0-rc.3 (changes since 3.5.0-rc.2)
 ==================
