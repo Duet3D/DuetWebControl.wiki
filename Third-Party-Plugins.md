@@ -80,7 +80,7 @@ Note that the `dwcVersion` of this file is set to `auto`. This means whenever yo
 
 ## index.js
 
-The file `index.js` is the main entry point of your plugin and it is executed as soon as your plugin is loaded. Here you can register your own DWC routes and tabs. You can look through the source code of the integrated plugins in `src/plugins` to see how this can be achieved. The [EndstopsPlugin](https://github.com/Duet3D/DSF-Plugins/tree/dev/EndstopsMonitor/src) is another good starting point.
+The file `index.js` is the main entry point of your plugin and it is executed as soon as your plugin is loaded. Here you can register your own DWC routes and tabs. You can look through the source code of the integrated plugins in `src/plugins` to see how this can be achieved. The [EndstopsPlugin](https://github.com/Duet3D/DSF-Plugins/tree/master/EndstopsMonitorPlugin) is another good starting point.
 
 Check out the [src/routes/index.js](https://github.com/Duet3D/DuetWebControl/blob/v3.4-dev/src/routes/index.js) file to see how you can
 - register custom menu categories (`registerCategory`)
