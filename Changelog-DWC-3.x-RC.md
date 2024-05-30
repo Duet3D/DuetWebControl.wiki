@@ -1,3 +1,25 @@
+Version 3.5.2-rc.1 (changes since 3.5.1)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.2-rc.1
+- RepRapFirmware 3.5.2-rc.1
+
+Changed behaviour:
+- Try to use inofficial location.reload(true) call when reloading the UI to avoid cache issues
+- Retry AJAX requests after delay on CONN_RST in standalone mode
+
+New features:
+- Made delay between AJAX retries configurable and reduced default from 2s to 200ms
+
+Bug fixes:
+- Fixed bad E-STOP animations on msgbox changes
+- Map handling in the Object Model Browser was broken
+- Improved G-code syntax highlighting
+- "Show all layers" option was only shown after the 30th layer
+- Fixed custom precision of Z coordinates
+- Fixed version check for prereleases
+
 Version 3.5.0-rc.4 (changes since 3.5.0-rc.3)
 ==================
 
