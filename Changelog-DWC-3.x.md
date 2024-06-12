@@ -19,6 +19,7 @@ Bug fixes:
 - Fixed custom precision of Z coordinates
 - Map handling in the Object Model Browser wasn't working
 - Fixed bad E-STOP animations on msgbox changes
+- Warning or error message about incompatible software versions could show up while updating expansion board firmware
 
 Version 3.5.1 (changes since 3.5.0)
 =============
