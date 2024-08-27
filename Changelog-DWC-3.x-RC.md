@@ -1,3 +1,17 @@
+Version 3.5.3-rc.1 (changes since 3.5.2)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.3-rc.1
+- RepRapFirmware 3.5.3-rc.1
+
+New features:
+- CAN address of expansion board is displayed in the electronics panel in the settings
+
+Bug fixes:
+- Axes with triggered endstops were not displayed the status panel in CNC mode
+- Improved check for incompatible versions
+
 Version 3.5.2-rc.1 (changes since 3.5.1)
 ==================
 
