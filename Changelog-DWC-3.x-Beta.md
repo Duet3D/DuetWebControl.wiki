@@ -1,3 +1,13 @@
+Version 3.6.0-beta.1 (changes since 3.5.3)
+==============
+
+New features:
+- Merged tabs for integrated and external plugins into single list
+- Moved connector and syntax highlighting files to separate libraries
+
+Changed behaviour:
+- DWC should reload itself automatically when a DSF version change is detected
+
 Version 3.5.0-beta.4
 ==============
 
