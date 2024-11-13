@@ -1,3 +1,13 @@
+Version 3.6.0-beta.2 (changes since 3.6.0-beta.1)
+==============
+
+New features:
+- Added back wide-band option to IS plugin
+- Enable comment toggling with Ctrl+/
+
+Bug fixes:
+- Fixed minimum for extrusion factor inputs
+
 Version 3.6.0-beta.1 (changes since 3.5.3)
 ==============
 
