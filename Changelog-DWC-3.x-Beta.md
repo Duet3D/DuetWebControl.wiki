@@ -7,6 +7,7 @@ New features:
 
 Bug fixes:
 - Fixed minimum for extrusion factor inputs
+- Fixed "Indent Comments" and "GCode Reference" buttons when editing G-code
 
 Version 3.6.0-beta.1 (changes since 3.5.3)
 ==============
