@@ -1,3 +1,14 @@
+Version 3.5.4 (changes since 3.5.3)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.5.4
+- RepRapFirmware 3.5.4
+
+Bug fixes:
+- Fixed minimum value for extrusion factor inputs
+- Fixed "Add spindle RPM" functiionality
+
 Version 3.5.3 (changes since 3.5.2)
 =============
 
