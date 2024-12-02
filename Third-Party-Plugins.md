@@ -87,7 +87,7 @@ Check out the [src/routes/index.js](https://github.com/Duet3D/DuetWebControl/blo
 - register custom menu items and routes (`registerRoute`)
 - register custom settings tabs on the General or Machine-Specific pages (`registerSettingTab`)
 
-## Plugin import
+## Plugin import (only for version 3.5 and older)
 
 To load your plugin, you must add a new `import` statement to `src/plugins/index.js`. At the end of this file, you can find this line:
 
