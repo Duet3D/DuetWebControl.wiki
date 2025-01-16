@@ -1,3 +1,21 @@
+Version 3.6.0-beta.3 (changes since 3.6.0-beta.2)
+==============
+
+New features:
+- Sliders can be locked or unlocked in mobile views (#495)
+- Added prompt when deleting files
+- Ask for files to be forcefully overwritten on conflict (#472)
+- When the filament change dialog opens, it is no longer unloaded before a new filament is selected
+- When the filament is being changed, the prompt between unload and load can be deactivated on the `Settings -> General -> Behaviour` panel
+
+Changed behaviour:
+- WiFi server binaries are no longer renamed on upload to avoid installation of unsuitable binaries
+
+Bug fixes:
+- Object model browser documentation was no longer working (v3.6-beta only)
+- Values of `plugins[].data` were not correctly updated
+- Temperature presets for combined heaters were incorrect
+
 Version 3.6.0-beta.2 (changes since 3.6.0-beta.1)
 ==============
 
