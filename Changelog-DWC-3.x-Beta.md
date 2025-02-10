@@ -1,3 +1,10 @@
+Version 3.6.0-beta.4 (changes since 3.6.0-beta.3)
+==============
+
+New features:
+- Added support for webcam streams via WebRTC using `ws://` and `wss://` prefixes
+- Negative temperatures are now supported in the temperature chart. The minimum is determined from the heater monitor objects (low temp conditions) and from the dropdown items as configured in DWC
+
 Version 3.6.0-beta.3 (changes since 3.6.0-beta.2)
 ==============
 
