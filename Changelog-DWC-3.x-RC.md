@@ -1,3 +1,15 @@
+Version 3.6.0-rc.1 (changes since 3.6.0-beta.4)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0-rc.1
+- RepRapFirmware 3.6.0-rc.1
+
+Bug fixes:
+- Fixed duplicate code sending when returning from msgbox
+- File timestamps were not correctly transmitted when uploading files in SBC mode
+- Display of `customInfo` in the object model browser was not working
+
 Version 3.5.3-rc.1 (changes since 3.5.2)
 ==================
 
