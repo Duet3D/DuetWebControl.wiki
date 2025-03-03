@@ -1,14 +1,36 @@
-Version 3.6.0-rc.1 (changes since 3.6.0-beta.4)
+Version 3.6.0-rc.1 (changes since 3.5.4)
 ==================
 
 Compatible versions:
 - DuetSoftwareFramework 3.6.0-rc.1
 - RepRapFirmware 3.6.0-rc.1
 
+Changed behaviour:
+- WiFi server binaries are no longer renamed on upload to avoid installation of unsuitable binaries
+- DWC should reload itself automatically when a DSF version change is detected
+
+New features:
+- Added support for webcam streams via WebRTC using `ws://` and `wss://` prefixes
+- Negative temperatures are now supported in the temperature chart. The minimum is determined from the heater monitor objects (low temp conditions) and from the dropdown items as configured in DWC
+- Sliders can be locked or unlocked in mobile views (#495)
+- Added prompt when deleting files
+- Ask for files to be forcefully overwritten on conflict (#472)
+- When the filament change dialog opens, it is no longer unloaded before a new filament is selected
+- When the filament is being changed, the prompt between unload and load can be deactivated on the `Settings -> General -> Behaviour` panel
+- Added back wide-band option to IS plugin
+- Enable comment toggling with Ctrl+/
+- Merged tabs for integrated and external plugins into single list
+- Moved connector and syntax highlighting files to separate libraries
+
 Bug fixes:
 - Fixed duplicate code sending when returning from msgbox
 - File timestamps were not correctly transmitted when uploading files in SBC mode
 - Display of `customInfo` in the object model browser was not working
+- Object model browser documentation was no longer working (v3.6-beta only)
+- Values of `plugins[].data` were not correctly updated
+- Temperature presets for combined heaters were incorrect
+- Fixed minimum for extrusion factor inputs
+- Fixed "Indent Comments" and "GCode Reference" buttons when editing G-code
 
 Version 3.5.3-rc.1 (changes since 3.5.2)
 ==================
