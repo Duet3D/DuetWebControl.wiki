@@ -1,3 +1,18 @@
+Version 3.6.0-rc.2 (changes since 3.6.0-rc.1)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0-rc.2
+- RepRapFirmware 3.6.0-rc.2
+
+New features:
+- Added new script to build plugins with file lists
+
+Bug fixes:
+- Fixed webcam when using static image URLs
+- Fixed invalid DSF version fields in build scripts
+- "Operation cancelled" is no longer displayed when installing system update ZIPs
+
 Version 3.6.0-rc.1 (changes since 3.5.4)
 ==================
 
