@@ -6,6 +6,7 @@ Compatible versions:
 - RepRapFirmware 3.6.0-rc.2
 
 New features:
+- Added new "Reassign Filament" option to filament drop-down to overwrite the currently loaded filament without running unload/load macros
 - Added new script to build plugins with file lists
 - Added support for `auto` and `auto-major` values in `rrfVersion` when building plugins using plugin build scripts
 
