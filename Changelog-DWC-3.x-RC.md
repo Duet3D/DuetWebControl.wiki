@@ -7,6 +7,7 @@ Compatible versions:
 
 New features:
 - Added new script to build plugins with file lists
+- Added support for `auto` and `auto-major` values in `rrfVersion` when building plugins using plugin build scripts
 
 Bug fixes:
 - Fixed webcam when using static image URLs
