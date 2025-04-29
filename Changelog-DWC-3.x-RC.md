@@ -2,8 +2,8 @@ Version 3.6.0-rc.3 (changes since 3.6.0-rc.2)
 ==================
 
 Compatible versions:
-- DuetSoftwareFramework 3.6.0-rc.2
-- RepRapFirmware 3.6.0-rc.2
+- DuetSoftwareFramework 3.6.0-rc.3
+- RepRapFirmware 3.6.0-rc.3
 
 New features:
 - Added support for new `job.timesLeft.toPause` estimate (`M73 C`)
