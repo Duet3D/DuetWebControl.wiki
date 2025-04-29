@@ -1,3 +1,17 @@
+Version 3.6.0-rc.3 (changes since 3.6.0-rc.2)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0-rc.2
+- RepRapFirmware 3.6.0-rc.2
+
+New features:
+- Added support for new `job.timesLeft.toPause` estimate (`M73 C`)
+
+Bug fixes:
+- Filament and tool change controls are disabled when the machine is busy printing
+- Message boxes do not print dedicate outputs of `M292` any more
+
 Version 3.6.0-rc.2 (changes since 3.6.0-rc.1)
 ==================
 
