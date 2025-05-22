@@ -1,3 +1,61 @@
+Version 3.6.0 (changes since 3.5.4)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0
+- RepRapFirmware 3.6.0
+
+New features:
+- Added support for new `job.timesLeft.toPause` estimate (`M73 C`)
+
+Bug fixes:
+- Filament and tool change controls are disabled when the machine is busy printing
+- Message boxes do not print dedicate outputs of `M292` any more
+
+Version 3.6.0-rc.2 (changes since 3.6.0-rc.1)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0-rc.2
+- RepRapFirmware 3.6.0-rc.2
+
+New features:
+- Added new "Reassign Filament" option to filament drop-down to overwrite the currently loaded filament without running unload/load macros
+- Added new script to build plugins with file lists
+- Added support for `auto` and `auto-major` values in `rrfVersion` when building plugins using plugin build scripts
+
+Bug fixes:
+- Fixed webcam when using static image URLs
+- Fixed invalid DSF version fields in build scripts
+- "Operation cancelled" is no longer displayed when installing system update ZIPs
+
+Version 3.6.0-rc.1 (changes since 3.5.4)
+==================
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.0-rc.1
+- RepRapFirmware 3.6.0-rc.1
+
+Changed behaviour:
+- WiFi server binaries are no longer renamed on upload to avoid installation of unsuitable binaries
+- DWC should reload itself automatically when a DSF version change is detected
+
+New features:
+- Added support for webcam streams via WebRTC using `ws://` and `wss://` prefixes
+- Negative temperatures are now supported in the temperature chart. The minimum is determined from the heater monitor objects (low temp conditions) and from the dropdown items as configured in DWC
+- Sliders can be locked or unlocked in mobile views (#495)
+- Added prompt when deleting files
+- Ask for files to be forcefully overwritten on conflict (#472)
+- When the filament change dialog opens, it is no longer unloaded before a new filament is selected
+- When the filament is being changed, the prompt between unload and load can be deactivated on the `Settings -> General -> Behaviour` panel
+- Added back wide-band option to IS plugin
+- Enable comment toggling with Ctrl+/
+- Merged tabs for integrated and external plugins into single list
+- Moved connector and syntax highlighting files to separate libraries
+
+Bug fixes:
+
+
 Version 3.5.4 (changes since 3.5.3)
 =============
 
