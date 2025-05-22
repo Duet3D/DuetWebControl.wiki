@@ -6,41 +6,6 @@ Compatible versions:
 - RepRapFirmware 3.6.0
 
 New features:
-- Added support for new `job.timesLeft.toPause` estimate (`M73 C`)
-
-Bug fixes:
-- Filament and tool change controls are disabled when the machine is busy printing
-- Message boxes do not print dedicate outputs of `M292` any more
-
-Version 3.6.0-rc.2 (changes since 3.6.0-rc.1)
-==================
-
-Compatible versions:
-- DuetSoftwareFramework 3.6.0-rc.2
-- RepRapFirmware 3.6.0-rc.2
-
-New features:
-- Added new "Reassign Filament" option to filament drop-down to overwrite the currently loaded filament without running unload/load macros
-- Added new script to build plugins with file lists
-- Added support for `auto` and `auto-major` values in `rrfVersion` when building plugins using plugin build scripts
-
-Bug fixes:
-- Fixed webcam when using static image URLs
-- Fixed invalid DSF version fields in build scripts
-- "Operation cancelled" is no longer displayed when installing system update ZIPs
-
-Version 3.6.0-rc.1 (changes since 3.5.4)
-==================
-
-Compatible versions:
-- DuetSoftwareFramework 3.6.0-rc.1
-- RepRapFirmware 3.6.0-rc.1
-
-Changed behaviour:
-- WiFi server binaries are no longer renamed on upload to avoid installation of unsuitable binaries
-- DWC should reload itself automatically when a DSF version change is detected
-
-New features:
 - Added support for webcam streams via WebRTC using `ws://` and `wss://` prefixes
 - Negative temperatures are now supported in the temperature chart. The minimum is determined from the heater monitor objects (low temp conditions) and from the dropdown items as configured in DWC
 - Sliders can be locked or unlocked in mobile views (#495)
@@ -52,9 +17,29 @@ New features:
 - Enable comment toggling with Ctrl+/
 - Merged tabs for integrated and external plugins into single list
 - Moved connector and syntax highlighting files to separate libraries
+- Added new "Reassign Filament" option to filament drop-down to overwrite the currently loaded filament without running unload/load macros
+- Added new script to build plugins with file lists
+- Added support for `auto` and `auto-major` values in `rrfVersion` when building plugins using plugin build scripts
+- Added support for new `job.timesLeft.toPause` estimate (`M73 C`)
+
+Changed behaviour:
+- WiFi server binaries are no longer renamed on upload to avoid installation of unsuitable binaries
+- DWC should reload itself automatically when a DSF version change is detected
 
 Bug fixes:
-
+- Fixed duplicate code sending when returning from msgbox
+- File timestamps were not correctly transmitted when uploading files in SBC mode
+- Display of `customInfo` in the object model browser was not working
+- Object model browser documentation was no longer working (v3.6-beta only)
+- Values of `plugins[].data` were not correctly updated
+- Temperature presets for combined heaters were incorrect
+- Fixed minimum for extrusion factor inputs
+- Fixed "Indent Comments" and "GCode Reference" buttons when editing G-code
+- Fixed webcam when using static image URLs
+- Fixed invalid DSF version fields in build scripts
+- "Operation cancelled" is no longer displayed when installing system update ZIPs
+- Filament and tool change controls are disabled when the machine is busy printing
+- Message boxes do not print dedicate outputs of `M292` any more
 
 Version 3.5.4 (changes since 3.5.3)
 =============
