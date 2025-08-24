@@ -1,4 +1,18 @@
-Version 3.6.0 (changes since 3.5.4, in preparation)
+Version 3.6.1 (changes since 3.6.0, in preparation)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.1
+- RepRapFirmware 3.6.1
+
+New features:
+- Updated Chinese translations (thanks @JiaZun)
+
+Changed behaviour:
+- Only up to 3 decimal points can be displayed for axis coordinates (limited by RRF OM)
+- Code input boxes are no longer cleared when the connection is lost
+
+Version 3.6.0 (changes since 3.5.4)
 =============
 
 Compatible versions:
