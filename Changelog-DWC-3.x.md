@@ -12,6 +12,9 @@ Changed behaviour:
 - Only up to 3 decimal points can be displayed for axis coordinates (limited by RRF OM)
 - Code input boxes are no longer cleared when the connection is lost
 
+Bug fixes:
+- When indenting G-code lines, the indentation could be wrong if the line contained embedded semicolons
+
 Version 3.6.0 (changes since 3.5.4)
 =============
 
