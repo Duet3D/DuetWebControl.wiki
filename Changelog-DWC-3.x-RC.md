@@ -1,4 +1,4 @@
-Version 3.6.2-rc.1 (changes since 3.6.1, in preparation)
+Version 3.6.2-rc.1 (changes since 3.6.1)
 =============
 
 Compatible versions:
