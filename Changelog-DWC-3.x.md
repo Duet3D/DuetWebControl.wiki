@@ -1,3 +1,27 @@
+Version 3.6.2 (changes since 3.6.1)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.2
+- RepRapFirmware 3.6.2
+
+New features:
+- Extrusion units are now dynamic (i.e. either `in` or `mm` depending on current config)
+- Allow uncritical menu items to be hidden
+- Tool grouping criteria can be changed
+- Mixing options on the dashboard can be turned off for tools with multiple extruders
+- Added decimal separators to OSK
+- If daemon.g is running when it is edited, a message is shown to highlight that a restart may be required
+
+Changed behaviour:
+- If bed/chamber heaters have diverging state/active/standby values, those items are no longer displayed as a group even if configured
+- Active/standby controls for single bed/chamber groups use first heater's taget values
+
+Bug fixes:
+- If a message box was open before a reconnect event, it wasn't automatically displayed again (thanks blaggacao)
+- Fixed variable scope in "Indent Comments" feature
+- Fixed display of nested arrays in the OM browser
+
 Version 3.6.1 (changes since 3.6.0)
 =============
 
