@@ -1,18 +1,3 @@
-Version 3.6.3 (in preparation, changes since 3.6.2)
-=============
-
-Compatible versions:
-- DuetSoftwareFramework 3.6.3
-- RepRapFirmware 3.6.3
-
-New features:
-- Added "Run Macro" context menu option to System Files list
-
-Bug fixes:
-- Fixed minor bugs in the IS and Height Map plugins
-- Right-click behaviour was partially incorrect in file lists
-- Added missing translations
-
 Version 3.6.2 (changes since 3.6.1)
 =============
 
