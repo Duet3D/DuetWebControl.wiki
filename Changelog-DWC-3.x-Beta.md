@@ -6,6 +6,7 @@ New features:
 - All panels are now customisable
 - Chart data can be downloaded and custom values can be displayed
 - File Explorer and Editor are now tabbed and routable
+- Added recursion support to various file explorer commands
 - Added thumbnail/G-code stream/G-code viewer to Job Status page
 - Codes and object model fields to be looked up by pressing `F4` or pressing the corresponding lookup button
 - Added hover info to G-codes, G-code parameters, and object model values
