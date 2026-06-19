@@ -1,3 +1,22 @@
+Version 3.7.0-beta.1 (changes since 3.6.3)
+==============
+
+New features:
+- Completely rewritten using latest Vue/Vuetify/Pinia dependencies
+- All panels are now customisable
+- Chart data can be downloaded and custom values can be displayed
+- File Explorer and Editor are now tabbed and routable
+- Added thumbnail/G-code stream/G-code viewer to Job Status page
+- Codes and object model fields to be looked up by pressing `F4` or pressing the corresponding lookup button
+- Added hover info to G-codes, G-code parameters, and object model values
+- Added various settings and introduced sub-routes for settings tabs
+
+Changed behaviour:
+- G-code viewer loads file for rendering, job status follows progress
+- Rewritten plugin API to make version dependencies less critical (see `window.DWC`)
+- Moved machine/software overview from Settings -> Machine-Specific to Settings -> Infrastructure
+- Migrated various global settings to panel/component-specific settings
+
 Version 3.6.2-beta.1 (changes since 3.6.1)
 ==============
 
