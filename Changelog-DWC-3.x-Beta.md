@@ -9,6 +9,8 @@ New features:
 - The Settings page restores the tab that was used last
 - Added a button to return to the device list when running inside the FindMyDuet app
 - Added links to URLs in the object model browser documentation
+- Multi-file analysis in the input shaping plugin handles recordings with different sample rates and lengths, and axis names come from the recorded file
+- Updated the G-code documentation (M575 F, M915 alternatives)
 
 Plugins and architecture:
 - Added `registerModelPatch` and `patchModel` so plugins can augment incoming object model updates
@@ -33,6 +35,7 @@ Bug fixes:
 - Version checks did not handle prerelease suffixes
 - Failed firmware uploads reported the wrong error message
 - The G-code viewer camera was reset when a job started
+- The printing file position jumped ahead of the code being executed
 - Plugins with styles required a `package.json` to build, and stale chunks could end up in the package ZIP
 
 Version 3.7.0-beta.2 (changes since 3.7.0-beta.1)
