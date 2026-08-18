@@ -1,5 +1,6 @@
 Version 3.7.0-beta.3 (changes since 3.7.0-beta.2)
 ==============
+
 New features:
 - Added the measured force in grams of load cell probes to the status panel, with the raw readings moved into the tooltip
 - Probe trigger highlighting uses the reported force where there is one, and negative probe thresholds are supported
