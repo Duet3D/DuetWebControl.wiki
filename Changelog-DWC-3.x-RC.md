@@ -14,7 +14,7 @@ New features:
 
 Plugins and architecture:
 - Moved the shared accelerometer helpers of the input shaping plugin into a composable
-- Updated `@duet3d/motionanalysis` to 3.7.0-beta.5 so the estimated shaper effect accounts for damping, and `@duet3d/objectmodel` to 3.7.0-beta.18
+- Updated `@duet3d/motionanalysis` to 3.7.0-rc.1 so the estimated shaper effect accounts for damping, and the remaining Duet3D packages to their 3.7.0-rc versions
 
 Changed behaviour:
 - The motor waveform tuning tab is only shown when the driver supports it
@@ -26,6 +26,7 @@ Changed behaviour:
 - Motion analysis charts render the frequency and damping a profile was recorded with while the input fields mirror the object model, and estimating the shaper effect is disabled for recordings made with input shaping enabled
 - Chart scales are kept while comparing recordings
 - `M292` no longer waits for G-code replies
+- The first HTTP retry after a 503 response waits like the following ones, and the default retry delay is 100 ms instead of 200 ms
 
 Bug fixes:
 - The G-Code Viewer gauges kept scheduling d3 transitions that never completed, piling up until the browser tab locked up
@@ -41,6 +42,8 @@ Bug fixes:
 - The Home All button in the recording dialogs did not indicate progress and was misaligned
 - Recording dialogs could be dismissed while collecting
 - Freshly written accelerometer files could be downloaded without their trailer in SBC mode
+- WiFi server and PanelDue binaries as well as the DSF and DWC update bundles were only recognised under their exact file names, so a download renamed by the browser like `DuetWiFiServer (1).bin` did not start an update
+- `DuetScreen.bin` was offered as a PanelDue firmware update although a DuetScreen is updated from its own SD card
 - Various layout and truncation issues on the analysis tabs
 
 Version 3.6.3-rc.1 (changes since 3.6.2)
