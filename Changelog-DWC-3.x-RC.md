@@ -11,6 +11,8 @@ New features:
 - Added a Tune Motor dialog that minimizes the vibration harmonics of a motor, via `M970.3` in phase stepping mode or the driver's sine table (`M569.2`) in step/dir mode, for local and CAN-connected drivers alike
 - Added a chart and table summary view with configurable unit and number of harmonics to the motor analysis tab
 - Merged the Current Settings tab and the input shapers panel into the Input Shaping tab, which shows the current shaper response while no profile is selected
+- Added Duplicate to the context menu of the filaments directory, which copies the files of a filament to a new one
+- New Directory creates a filament with empty `load.g`, `config.g` and `unload.g` when it is used in the filaments directory
 
 Plugins and architecture:
 - Moved the shared accelerometer helpers of the input shaping plugin into a composable
@@ -27,6 +29,7 @@ Changed behaviour:
 - Chart scales are kept while comparing recordings
 - `M292` no longer waits for G-code replies
 - The first HTTP retry after a 503 response waits like the following ones, and the default retry delay is 100 ms instead of 200 ms
+- Renaming or deleting a loaded filament asks for confirmation because its unload macro is no longer found afterwards
 
 Bug fixes:
 - The G-Code Viewer gauges kept scheduling d3 transitions that never completed, piling up until the browser tab locked up
