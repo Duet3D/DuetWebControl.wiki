@@ -11,7 +11,7 @@ New features:
 - The G-code editor knows `M601` and the values of the `M950` T and K parameters, and no longer offers `M301`, `M304` and `M573`
 
 Plugins and architecture:
-- Updated `@duet3d/objectmodel` to 3.7.0-rc.5 and `@duet3d/monacotokens` to 3.7.0-rc.2
+- Updated `@duet3d/objectmodel` to 3.7.0-rc.6 and `@duet3d/monacotokens` to 3.7.0-rc.2
 - Updated the other dependencies
 
 Changed behaviour:
