@@ -15,12 +15,13 @@ Plugins and architecture:
 - Updated the other dependencies
 
 Changed behaviour:
+- The recording dialogs of the input shaping plugin list the accelerometers from `sensors.accelerometers` by their `M955` number and board, record with the selected one and wait for its run to complete; motor profile filenames carry the accelerometer number instead of a board address
 - The frequency sweep of the current shaper extends past the configured centre frequency instead of ending at 90 Hz
 - Failed loads of lazily loaded UI parts are reported as an error notification, and a failed editor setup is retried the next time an editor opens
 - The job G-code stream and the G-code viewer report editor load failures instead of spinning forever
 
 Bug fixes:
-- Accelerometer recordings in the input shaping plugin passed a board address to `M956 P` instead of the accelerometer number RRF 3.7 expects, recordings use accelerometer 0 for now
+- Accelerometer recordings in the input shaping plugin passed a board address to `M956 P` instead of the accelerometer number RRF 3.7 expects
 - The centre frequency field of the input shaping plugin accepted 10-1000 Hz instead of the 4-400 Hz `M593 F` allows, and rejected fractional values
 - The code stream of the G-code viewer was never syntax highlighted
 - Toggling the theme loaded the full Monaco editor, adding 110 kB (gzipped) to the download
