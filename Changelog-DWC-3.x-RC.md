@@ -1,3 +1,31 @@
+Version 3.7.0-rc.2 (changes since 3.7.0-rc.1)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.7.0-rc.2
+- RepRapFirmware 3.7.0-rc.2
+
+New features:
+- The Tune Motor dialog supports drivers in closed loop and assisted open loop mode, which are tuned via `M970.3` with a free phase
+- Added TOOLINDX to the boards that support motor waveform tuning
+- The G-code editor knows `M601` and the values of the `M950` T and K parameters, and no longer offers `M301`, `M304` and `M573`
+
+Plugins and architecture:
+- Updated `@duet3d/objectmodel` to 3.7.0-rc.3 and `@duet3d/monacotokens` to 3.7.0-rc.2
+- Updated the other dependencies
+
+Changed behaviour:
+- The frequency sweep of the current shaper extends past the configured centre frequency instead of ending at 90 Hz
+- Failed loads of lazily loaded UI parts are reported as an error notification, and a failed editor setup is retried the next time an editor opens
+- The job G-code stream and the G-code viewer report editor load failures instead of spinning forever
+
+Bug fixes:
+- Accelerometer recordings in the input shaping plugin passed a board address to `M956 P` instead of the accelerometer number RRF 3.7 expects, recordings use accelerometer 0 for now
+- The centre frequency field of the input shaping plugin accepted 10-1000 Hz instead of the 4-400 Hz `M593 F` allows, and rejected fractional values
+- The code stream of the G-code viewer was never syntax highlighted
+- Toggling the theme loaded the full Monaco editor, adding 110 kB (gzipped) to the download
+- The G-code editor described the `M955` and `M956` parameters with the pre-3.7 syntax and `M308 U` as a unit string instead of a temperature offset
+
 Version 3.7.0-rc.1 (changes since 3.7.0-beta.3)
 =============
 
