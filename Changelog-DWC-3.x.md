@@ -83,7 +83,7 @@ Plugins and architecture:
 - Added `registerCodeInterceptor` so plugins can rewrite or answer codes sent by DWC
 - Externalized the Vuetify composables so external plugins can use them
 - Standalone plugin builds install missing dependencies declared in the plugin `package.json` and remove them again afterwards; in-tree plugins report the missing packages instead
-- Stable builds ship their sourcemaps as `srcmaps.zip` and plugin builds as `<id>-<version>-srcmap.zip`, with `scripts/resolve-stack.js` to decode minified stack traces offline
+- Stable builds ship their sourcemaps as `DuetWebControl-srcmaps.zip` and plugin builds as `<id>-<version>-srcmap.zip`, with `scripts/resolve-stack.js` to decode minified stack traces offline
 - Documented the new plugin hooks, npm dependencies and sourcemap handling in `PLUGINS.md`
 - Updated the Duet3D packages to 3.7.0 and `monaco-editor-core` to 0.57
 - Releases ship a CycloneDX software BOM as `DuetWebControl-sbom.json`, written by `npm run sbom`
