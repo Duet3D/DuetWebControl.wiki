@@ -86,6 +86,7 @@ Plugins and architecture:
 - Stable builds ship their sourcemaps as `srcmaps.zip` and plugin builds as `<id>-<version>-srcmap.zip`, with `scripts/resolve-stack.js` to decode minified stack traces offline
 - Documented the new plugin hooks, npm dependencies and sourcemap handling in `PLUGINS.md`
 - Updated the Duet3D packages to 3.7.0 and `monaco-editor-core` to 0.57
+- Releases ship a CycloneDX software BOM as `DuetWebControl-sbom.json`, written by `npm run sbom`
 
 Changed behaviour:
 - The G-code viewer loads the file for rendering while the job status follows the progress
@@ -124,6 +125,7 @@ Bug fixes:
 - The centre frequency field of the input shaping plugin accepted 10-1000 Hz instead of the 4-400 Hz `M593 F` allows, and rejected fractional values
 - Motor profile directions and step factors were wrong on core kinematics whose matrix is not symmetric, such as markForged and CoreXZ
 - Buttons that send a code showed neither its reply nor its error, so a failed homing attempt from the Movement panel reported nothing
+- The WiFi server version was listed on boards that report a disabled WiFi interface without a module fitted, like an MB6HC v1.02 or later
 - Dialogs opened and closed in a background tab flashed up when it was reactivated
 - The `skip` keyword was upper-cased in the code input
 - Plugin route overrides could not be keyed on the Explorer and Jobs catch-all paths because the generated router typings spelled them differently than the router records (#520)
