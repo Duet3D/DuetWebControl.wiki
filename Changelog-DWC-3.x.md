@@ -123,6 +123,7 @@ Bug fixes:
 - Accelerometer recordings in the input shaping plugin passed a board address to `M956 P` instead of the accelerometer number RRF 3.7 expects
 - The centre frequency field of the input shaping plugin accepted 10-1000 Hz instead of the 4-400 Hz `M593 F` allows, and rejected fractional values
 - Motor profile directions and step factors were wrong on core kinematics whose matrix is not symmetric, such as markForged and CoreXZ
+- Buttons that send a code showed neither its reply nor its error, so a failed homing attempt from the Movement panel reported nothing
 - Dialogs opened and closed in a background tab flashed up when it was reactivated
 - The `skip` keyword was upper-cased in the code input
 - Plugin route overrides could not be keyed on the Explorer and Jobs catch-all paths because the generated router typings spelled them differently than the router records (#520)
