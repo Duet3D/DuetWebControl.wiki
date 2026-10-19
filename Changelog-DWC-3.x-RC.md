@@ -1,3 +1,13 @@
+Version 3.6.4-rc.1 (changes since 3.6.3)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.4-rc.1
+- RepRapFirmware 3.6.4-rc.1
+
+Bug fixes:
+- The `skip` keyword was upper-cased in the G-code console input
+
 Version 3.7.0-rc.2 (changes since 3.7.0-rc.1)
 =============
 
