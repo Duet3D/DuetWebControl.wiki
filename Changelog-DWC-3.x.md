@@ -132,6 +132,23 @@ Bug fixes:
 - Fixed chamber heater control
 - Fixed some features outside secure contexts
 
+Version 3.6.4 (changes since 3.6.3)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.4
+- RepRapFirmware 3.6.4
+
+New features:
+- The G-code editor highlights the `skip` meta keyword
+
+Plugins and architecture:
+- Updated `@duet3d/objectmodel` to 3.6.4 and `@duet3d/monacotokens` to 3.6.3
+
+Bug fixes:
+- The `skip` keyword was upper-cased in the G-code console input
+- Several object model fields never matched what RepRapFirmware reports, so the Object Model Browser showed them under the wrong name or not at all: `move.kinematics.segmentation.minSegLength`, filament monitor sensitivity and calibration factor, current loop and ADS131 channel 0 sensor types, DueX driver sensors and the `initFailed` network state
+
 Version 3.6.3 (changes since 3.6.2)
 =============
 
