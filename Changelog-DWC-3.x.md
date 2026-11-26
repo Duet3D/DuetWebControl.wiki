@@ -20,6 +20,7 @@ New features:
 - Added the full path as a tooltip to Explorer tabs
 - Added file loading progress to the G-code viewer
 - Directories in the editor title are clickable
+- Added the `K` parameter of `M581` and `M581.1` to the G-code auto-completion
 
 Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
