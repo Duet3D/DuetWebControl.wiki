@@ -1,3 +1,47 @@
+Version 3.7.1-rc.1 (changes since 3.7.0)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.7.1-rc.1
+- RepRapFirmware 3.7.1-rc.1
+
+New features:
+- Added a feed hold button (`M25.1`) under the pause button in the job control panel, shown in CNC mode by default and configurable in the panel settings
+- Added optional feed hold and stop buttons next to the emergency stop button
+- Added feed hold, resume and abort controls to the title of the movement panel while motion is in progress or held
+- Added cancel and abort buttons to the job control panel while a job is held, and an abort button for held macros
+- Added the `held` machine status
+- Added CAN bus indicators and a bus change warning to the board list
+- Added cleanup of obsolete web files after a DWC update, including those left behind by DWC 3.6 (#509)
+- Added Dutch, Ukrainian and Russian translations and completed the German one
+- Added a combined Requested / Top Speed reading to the status panel
+- Added an option to hide the webcam in the chart panel
+- Added a context menu to the empty area of the Jobs and Explorer file lists
+- Added the full path as a tooltip to Explorer tabs
+- Added file loading progress to the G-code viewer
+- Directories in the editor title are clickable
+- Added the `K` parameter of `M581` and `M581.1` to the G-code auto-completion
+
+Plugins and architecture:
+- Panel title slots take the width left by the title so their content can be centred or right-aligned
+- Updated `@duet3d/objectmodel` to 3.7.2-rc.1, `@duet3d/connectors` to 3.7.1-rc.1 and `@duet3d/monacotokens` to 3.7.1-rc.2
+- Updated the other dependencies
+
+Changed behaviour:
+- The UI is frozen while a feed hold has stopped a move sent from DWC, apart from the buttons whose codes the firmware treats as urgent
+- Large buttons mode enlarges buttons, list items, inputs, selection controls, tabs and tables across the whole UI instead of a few panels
+- The filament menu in the tools panel stays available during a print, with only the edit option enabled
+- G-code file info is loaded in the current sort order of the file list
+- Camera inertia is off by default in the G-code viewer
+
+Bug fixes:
+- Explorer tabs did not follow renamed, moved or deleted files
+- G-code files sometimes opened without highlighting
+- Jog buttons were disabled at the axis limits with `M564 S0`
+- The window title did not show a progress of 0%
+- Several German strings were mistranslated or untranslated
+- The notification for a failed plugin stop reported a failed plugin start
+
 Version 3.6.4-rc.1 (changes since 3.6.3)
 =============
 
