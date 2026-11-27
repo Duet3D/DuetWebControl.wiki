@@ -41,6 +41,7 @@ Bug fixes:
 - The window title did not show a progress of 0%
 - Several German strings were mistranslated or untranslated
 - The notification for a failed plugin stop reported a failed plugin start
+- The incompatible versions warning could appear between the boards of a multi-board firmware update
 
 Version 3.7.0 (changes since 3.6.3)
 =============
