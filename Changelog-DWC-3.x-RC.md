@@ -8,7 +8,7 @@ Compatible versions:
 New features:
 - Added a feed hold button (`M25.1`) under the pause button in the job control panel, shown in CNC mode by default and configurable in the panel settings
 - Added optional feed hold and stop buttons next to the emergency stop button
-- Added feed hold, resume and abort controls to the title of the movement panel while motion is in progress or held
+- Added feed hold, resume and abort controls to the title of the movement panel. The feed hold button is enabled while the machine is busy or moving, and the resume and abort buttons replace it while the machine is held
 - Added cancel and abort buttons to the job control panel while a job is held, and an abort button for held macros
 - Added the `held` machine status
 - Added CAN bus indicators and a bus change warning to the board list
