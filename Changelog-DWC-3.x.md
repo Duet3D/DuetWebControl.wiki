@@ -24,7 +24,7 @@ New features:
 
 Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
-- Updated `@duet3d/objectmodel` to 3.7.2-rc.1, `@duet3d/connectors` to 3.7.1-rc.1 and `@duet3d/monacotokens` to 3.7.1-rc.2
+- Updated `@duet3d/objectmodel` to 3.7.2-rc.2, `@duet3d/connectors` to 3.7.1-rc.1 and `@duet3d/monacotokens` to 3.7.1-rc.2
 - Updated the other dependencies
 
 Changed behaviour:
