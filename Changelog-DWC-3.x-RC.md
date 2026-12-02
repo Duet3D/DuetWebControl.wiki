@@ -24,7 +24,7 @@ New features:
 
 Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
-- Updated `@duet3d/objectmodel` to 3.7.2-rc.3, `@duet3d/connectors` to 3.7.1-rc.1, `@duet3d/monacotokens` to 3.7.1-rc.2 and `@duet3d/gcodeviewer` to 3.7.1
+- Updated `@duet3d/objectmodel` to 3.7.2-rc.3, `@duet3d/connectors` to 3.7.1-rc.1, `@duet3d/monacotokens` to 3.7.1-rc.2 and `@duet3d/gcodeviewer` to 3.7.2
 - Updated the other dependencies
 
 Changed behaviour:
@@ -45,6 +45,7 @@ Bug fixes:
 - The incompatible versions warning could appear between the boards of a multi-board firmware update
 - The status, tools and temperature chart panels of the status container lost their settings when DWC was reloaded on another page
 - The G-code viewer camera stopped following a live print after the first layer change
+- The view cube of the G-code viewer flickered while the camera followed a live print or a viewer setting was changed
 
 Version 3.6.4-rc.1 (changes since 3.6.3)
 =============
