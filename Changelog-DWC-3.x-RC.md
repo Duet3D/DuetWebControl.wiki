@@ -24,7 +24,7 @@ New features:
 
 Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
-- Updated `@duet3d/objectmodel` to 3.7.2-rc.2, `@duet3d/connectors` to 3.7.1-rc.1 and `@duet3d/monacotokens` to 3.7.1-rc.2
+- Updated `@duet3d/objectmodel` to 3.7.2-rc.3, `@duet3d/connectors` to 3.7.1-rc.1, `@duet3d/monacotokens` to 3.7.1-rc.2 and `@duet3d/gcodeviewer` to 3.7.1
 - Updated the other dependencies
 
 Changed behaviour:
@@ -33,6 +33,7 @@ Changed behaviour:
 - The filament menu in the tools panel stays available during a print, with only the edit option enabled
 - G-code file info is loaded in the current sort order of the file list
 - Camera inertia is off by default in the G-code viewer
+- The job times panel is titled Time Remaining / Elapsed while a job is running
 
 Bug fixes:
 - Explorer tabs did not follow renamed, moved or deleted files
@@ -42,6 +43,8 @@ Bug fixes:
 - Several German strings were mistranslated or untranslated
 - The notification for a failed plugin stop reported a failed plugin start
 - The incompatible versions warning could appear between the boards of a multi-board firmware update
+- The status, tools and temperature chart panels of the status container lost their settings when DWC was reloaded on another page
+- The G-code viewer camera stopped following a live print after the first layer change
 
 Version 3.6.4-rc.1 (changes since 3.6.3)
 =============
