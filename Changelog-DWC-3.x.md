@@ -26,6 +26,7 @@ Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
 - Updated `@duet3d/objectmodel` to 3.7.2-rc.3, `@duet3d/connectors` to 3.7.1-rc.1, `@duet3d/monacotokens` to 3.7.1-rc.2 and `@duet3d/gcodeviewer` to 3.7.2
 - Updated the other dependencies
+- Releases come with a software BOM that complies with BSI TR-03183-2 and lists every delivered file with its SHA-512 hash and the packages bundled into it. The `npm run sbom` script has been removed
 
 Changed behaviour:
 - The UI is frozen while a feed hold has stopped a move sent from DWC, apart from the buttons whose codes the firmware treats as urgent

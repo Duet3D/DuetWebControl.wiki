@@ -47,6 +47,19 @@ Bug fixes:
 - The G-code viewer camera stopped following a live print after the first layer change
 - The view cube of the G-code viewer flickered while the camera followed a live print or a viewer setting was changed
 
+Version 3.6.5 (in preparation, changes since 3.6.4)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.6.5
+- RepRapFirmware 3.6.5
+
+Plugins and architecture:
+- Updated `@duet3d/objectmodel` to 3.6.5
+
+Bug fixes:
+- The incompatible versions warning could appear between the boards of a multi-board firmware update
+
 Version 3.6.4-rc.1 (changes since 3.6.3)
 =============
 
