@@ -6,20 +6,13 @@ Compatible versions:
 - RepRapFirmware 3.7.1
 
 New features:
-- Added a feed hold button (`M25.1`) under the pause button in the job control panel, shown in CNC mode by default and configurable in the panel settings
-- Added optional feed hold and stop buttons next to the emergency stop button
-- Added feed hold, resume and abort controls to the title of the movement panel. The feed hold button is enabled while the machine is busy or moving, and the resume and abort buttons replace it while the machine is held
-- Added cancel and abort buttons to the job control panel while a job is held, and an abort button for held macros
-- Added the `held` machine status
+- Added support for feed hold (`M25.1`) and the `held` machine status: a feed hold button under the pause button in the job control panel (shown in CNC mode by default, configurable in the panel settings), optional feed hold and stop buttons next to the emergency stop button, and feed hold, resume and abort controls in the title of the movement panel. While a job is held the job control panel offers cancel and abort buttons, and held macros can be aborted
 - Added CAN bus indicators and a bus change warning to the board list
 - Added cleanup of obsolete web files after a DWC update, including those left behind by DWC 3.6 (#509)
-- Added Dutch, Ukrainian and Russian translations and completed the German one
-- Added a combined Requested / Top Speed reading to the status panel
-- Added an option to hide the webcam in the chart panel
-- Added a context menu to the empty area of the Jobs and Explorer file lists
-- Added the full path as a tooltip to Explorer tabs
+- Added Dutch, Ukrainian and Russian translations, completed the German one and corrected several mistranslated German strings
+- Added a combined Requested / Top Speed reading to the status panel and an option to hide the webcam in the chart panel
+- Added a context menu to the empty area of the Jobs and Explorer file lists and the full path as a tooltip to Explorer tabs, and directories in the editor title are clickable
 - Added file loading progress to the G-code viewer
-- Directories in the editor title are clickable
 - Added the `K` parameter of `M581` and `M581.1` to the G-code auto-completion
 
 Plugins and architecture:
@@ -41,12 +34,9 @@ Bug fixes:
 - G-code files sometimes opened without highlighting
 - Jog buttons were disabled at the axis limits with `M564 S0`
 - The window title did not show a progress of 0%
-- Several German strings were mistranslated or untranslated
-- The notification for a failed plugin stop reported a failed plugin start
 - The incompatible versions warning could appear between the boards of a multi-board firmware update
 - The status, tools and temperature chart panels of the status container lost their settings when DWC was reloaded on another page
-- The G-code viewer camera stopped following a live print after the first layer change
-- The view cube of the G-code viewer flickered while the camera followed a live print or a viewer setting was changed
+- The G-code viewer camera stopped following a live print after the first layer change, and the view cube flickered while the camera followed a print or a viewer setting was changed
 
 Version 3.7.0 (changes since 3.6.3)
 =============
