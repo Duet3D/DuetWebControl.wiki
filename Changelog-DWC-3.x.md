@@ -17,7 +17,8 @@ New features:
 
 Plugins and architecture:
 - Panel title slots take the width left by the title so their content can be centred or right-aligned
-- Updated `@duet3d/objectmodel` to 3.7.2, `@duet3d/connectors` to 3.7.1, `@duet3d/monacotokens` to 3.7.1, `@duet3d/gcodeviewer` to 3.7.2 and `monaco-editor-core` to 0.58.0
+- Object model updates pass on the query scope of the connector, and `job.file.fileName` may be `null`
+- Updated `@duet3d/objectmodel` to 3.7.3, `@duet3d/connectors` to 3.7.2, `@duet3d/monacotokens` to 3.7.1, `@duet3d/gcodeviewer` to 3.7.2 and `monaco-editor-core` to 0.58.0
 - Updated the other dependencies
 - Releases come with a software BOM that complies with BSI TR-03183-2 and lists every delivered file with its SHA-512 hash and the packages bundled into it. The `npm run sbom` script has been removed
 
@@ -28,6 +29,9 @@ Changed behaviour:
 - G-code file info is loaded in the current sort order of the file list
 - Camera inertia is off by default in the G-code viewer
 - The job times panel is titled Time Remaining / Elapsed while a job is running
+- Clicking a firmware binary in the file explorer downloads it instead of opening it in the editor
+- Firmware updates are postponed while a job or another update is running
+- PanelDue firmware is installed on its own before the main board, so a failing PanelDue update no longer stops the others
 
 Bug fixes:
 - Explorer tabs did not follow renamed, moved or deleted files
@@ -37,6 +41,10 @@ Bug fixes:
 - The incompatible versions warning could appear between the boards of a multi-board firmware update
 - The status, tools and temperature chart panels of the status container lost their settings when DWC was reloaded on another page
 - The G-code viewer camera stopped following a live print after the first layer change, and the view cube flickered while the camera followed a print or a viewer setting was changed
+- Firmware binaries in the firmware directory could not be installed from their context menu
+- PanelDue firmware uploaded together with main board firmware was not installed in SBC mode, and backup copies such as `Duet3Firmware_MB6HC.bin.bak` were treated as firmware binaries
+- The firmware update dialog lost its text while fading out
+- Verbose object model fields such as the WiFi firmware file name were lost a minute or two after connecting
 
 Version 3.7.0 (changes since 3.6.3)
 =============
