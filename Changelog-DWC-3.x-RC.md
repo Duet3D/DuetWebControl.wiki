@@ -55,10 +55,16 @@ Compatible versions:
 - RepRapFirmware 3.6.5
 
 Plugins and architecture:
-- Updated `@duet3d/objectmodel` to 3.6.5
+- Updated `@duet3d/objectmodel` to 3.6.6, `@duet3d/connectors` to 3.6.1 and `@duet3d/monacotokens` to 3.6.4
+- Updated the other dependencies that remain compatible with Vue 2. Webpack is held at 5.99.7 so that plugins built for earlier 3.6 versions keep loading
+
+Changed behaviour:
+- PanelDue firmware is installed on its own before the main board, so a failing PanelDue update no longer stops the others
 
 Bug fixes:
 - The incompatible versions warning could appear between the boards of a multi-board firmware update
+- PanelDue firmware uploaded together with main board firmware was not installed in SBC mode
+- Backup copies such as `Duet3Firmware_MB6HC.bin.bak` were treated as firmware binaries
 
 Version 3.6.4-rc.1 (changes since 3.6.3)
 =============
