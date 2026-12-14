@@ -7,11 +7,17 @@ Compatible versions:
 
 New features:
 - The volume menu of the Jobs and Explorer pages lists every volume again and mounts unmounted ones, as in 3.6. It can also eject every volume but the first one; in SBC mode this applies to USB drives mounted automatically by DuetPi and needs the DuetPi Management Plugin
+- Ctrl+Click in the G-code editor jumps from a variable to its declaration and opens macro and job files named in the code. Object model paths open in the Object Model Browser while that plugin is loaded, and links are underlined only while Ctrl is held
+
+Plugins and architecture:
+- Updated `@duet3d/monacotokens` to 3.7.2-alpha.2
+- The software BOM is generated correctly on Windows
 
 Bug fixes:
-- File lists showed an error instead of "Drive is not mounted" for an unmounted volume, and did not refresh when a volume other than the first one was mounted or unmounted
-- A directory change requested while a file list was loading was dropped
+- File and macro lists showed an error instead of "Drive is not mounted" for an unmounted volume, and did not refresh when a volume other than the first one was mounted or unmounted
+- A directory change requested while a file or macro list was loading was dropped, and so was a changed start directory of the macro list
 - The tile view of file lists showed "no files" for missing directories and failed loads
+- The feed hold controls were not translated to German, Dutch, Russian and Ukrainian
 
 Version 3.7.1-rc.1 (changes since 3.7.0)
 =============
