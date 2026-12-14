@@ -1,3 +1,18 @@
+Version 3.7.2-rc.1 (in preparation, changes since 3.7.1)
+=============
+
+Compatible versions:
+- DuetSoftwareFramework 3.7.2-rc.1
+- RepRapFirmware 3.7.2-rc.1
+
+New features:
+- The volume menu of the Jobs and Explorer pages lists every volume again and mounts unmounted ones, as in 3.6. It can also eject every volume but the first one; in SBC mode this applies to USB drives mounted automatically by DuetPi and needs the DuetPi Management Plugin
+
+Bug fixes:
+- File lists showed an error instead of "Drive is not mounted" for an unmounted volume, and did not refresh when a volume other than the first one was mounted or unmounted
+- A directory change requested while a file list was loading was dropped
+- The tile view of file lists showed "no files" for missing directories and failed loads
+
 Version 3.7.1-rc.1 (changes since 3.7.0)
 =============
 
