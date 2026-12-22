@@ -8,10 +8,21 @@ Compatible versions:
 New features:
 - The volume menu of the Jobs and Explorer pages lists every volume again and mounts unmounted ones, as in 3.6. It can also eject every volume but the first one; in SBC mode this applies to USB drives mounted automatically by DuetPi and needs the DuetPi Management Plugin
 - Ctrl+Click in the G-code editor jumps from a variable to its declaration and opens macro and job files named in the code. Object model paths open in the Object Model Browser while that plugin is loaded, and links are underlined only while Ctrl is held
+- Axis and extruder labels show in their tooltip whether the motors are enabled, at idle current or disabled
+- Added pinch-to-zoom to the G-code viewer, and a long press on the view cube resets the camera
+- Panel settings can be opened by a long press on a collapsed panel title
+- Updated the G-code documentation and auto-completion
 
 Plugins and architecture:
-- Updated `@duet3d/monacotokens` to 3.7.2-alpha.2
+- Updated `@duet3d/objectmodel` to 3.7.4-alpha.3, `@duet3d/connectors` to 3.7.3, `@duet3d/monacotokens` to 3.7.2-alpha.4 and `@duet3d/gcodeviewer` to 3.7.4
 - The software BOM is generated correctly on Windows
+
+Changed behaviour:
+- Escape closes dialogs that have a cancel or close button, and the rename dialog selects the file name without its extension
+- The device list button in the app bar is replaced by a Back to app menu entry when running inside the FindMyDuet app, and connection messages there name the machine instead of its IP address
+- Job tiles are laid out two per row on phones, the feed hold controls in the title of the movement panel show only their icons and the temperature chart no longer offers a Webcam tab on small screens
+- File list breadcrumbs scroll to the current directory
+- The G-code viewer keeps the model clear of its buttons and the fullscreen temperatures, and hides those temperatures on phones
 
 Bug fixes:
 - File and macro lists showed an error instead of "Drive is not mounted" for an unmounted volume, and did not refresh when a volume other than the first one was mounted or unmounted
@@ -19,6 +30,9 @@ Bug fixes:
 - The tile view of file lists showed "no files" for missing directories and failed loads
 - The feed hold controls were not translated to German, Dutch, Russian and Ukrainian
 - Firmware updates could overwrite a binary with a similarly named one from the same ZIP file, for example `WiFiModule_esp32.bin` with `WiFiModule_esp32c5.bin` on STM32 boards
+- The job status line overflowed on phones
+- Touch drags on the G-code viewer also scrolled the page, and its page opened the soft keyboard on touch devices
+- The overlays of the fullscreen G-code viewer blocked the view cube
 
 Version 3.7.1-rc.1 (changes since 3.7.0)
 =============
