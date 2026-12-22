@@ -18,6 +18,7 @@ Bug fixes:
 - A directory change requested while a file or macro list was loading was dropped, and so was a changed start directory of the macro list
 - The tile view of file lists showed "no files" for missing directories and failed loads
 - The feed hold controls were not translated to German, Dutch, Russian and Ukrainian
+- Firmware updates could overwrite a binary with a similarly named one from the same ZIP file, for example `WiFiModule_esp32.bin` with `WiFiModule_esp32c5.bin` on STM32 boards
 
 Version 3.7.1-rc.1 (changes since 3.7.0)
 =============
